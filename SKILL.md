@@ -1,149 +1,180 @@
 ---
 name: video-copywriting-optimizer
-description: Optimize short-video copywriting for higher retention and conversion. Use when the user asks to write, rewrite, polish, or review short-video scripts, ad copy, product promo scripts, or any spoken-word content intended for platforms like Douyin, Kuaishou, Video Account, or YouTube Shorts.
+description: Optimize short-video copywriting for higher retention and conversion. Use when the user asks to write, rewrite, polish, or review short-video scripts, ad copy, product promo scripts, or any spoken-word content intended for platforms like Douyin, Kuaishou, Video Account, Bilibili, or YouTube Shorts.
 ---
 
 # Short-Video Copywriting Optimizer
 
-A universal paradigm for transforming draft scripts into high-retention, high-conversion short-video copy. Apply these nine principles **in order** — each builds on the previous.
+## Core Philosophy — 价值本位
+
+> 每条视频的终极目标 = **让观众觉得"看了这个视频，我的某个问题被解决了"**。
+
+动笔之前，先回答一个问题：**观众看完之后，具体带走了什么？** 如果答不出来，文案就没有存在的意义。所有后续原则都服务于这一条。
 
 ---
 
-## Nine-Principle Optimization Framework
+## Ten-Principle Optimization Framework
 
-### P1 — Hook 前置：疑问句开头
+### P1 — 痛点开场：用观众的问题开篇，而非产品
 
-The first sentence decides whether the viewer swipes away. Replace flat statements with a **curiosity-triggering question or counter-intuitive claim**.
+不要以产品名称或功能介绍开场。先说出观众**正在经历的痛苦**，让他觉得"这说的就是我"。
 
 | Before | After |
 |--------|-------|
+| 一台揣包里的Linux电脑 | 如果你觉得在PC和Mac上折腾龙虾太麻烦 |
 | 腾讯出了一个新工具叫 WorkBuddy | 微信上终于能用龙虾了？ |
-| 这款 App 可以帮你记账 | 月光族居然靠一个 App 存下了两万？ |
 
-**Rule**: Opening line must create an **information gap** — the viewer needs to keep watching to close it.
+**核心逻辑**：先建立共情（我懂你的苦），再引出方案（我有解法）。观众因为"被理解"而继续看，不是因为"被介绍"。
 
-### P2 — 卖点前移：黄金三秒堆价值
+### P2 — 去术语化：用直觉词替换技术黑话
 
-Move the strongest selling points (free / no setup / solves pain) to the **first 3 seconds** after the hook. Don't bury them in the middle.
+观众不关心技术名词，只关心"这东西对我有啥用"。所有专业术语都要翻译成**能在脑中产生画面的词**。
+
+| 术语 | 直觉替换 |
+|------|----------|
+| Linux电脑 | 赛博电脑 |
+| AI Agent | 帮你干活的数字员工 |
+| API 接口 | 直接连通 |
+| 命令行操作 | 说人话下命令 |
+
+**判断标准**：让一个完全不懂技术的朋友读这句话，如果他皱眉，就得换词。
+
+### P3 — 卖点前移：黄金三秒堆价值
+
+把最强卖点（免费/零门槛/解决大痛点）推到**开头前3秒**。不要铺垫半天才讲核心价值。
 
 **Checklist**:
-- [ ] Core benefit appears in the first 2–3 lines
-- [ ] "Free / no cost" mentioned before any feature list
-- [ ] Technical barriers dismissed immediately ("不用配环境！不用装依赖！")
+- [ ] 核心利益点出现在前 2-3 句
+- [ ] "免费/不用花钱"类信息在功能列表之前
+- [ ] 技术门槛在第一时间被打消（"不用配环境！不用装依赖！"）
 
-### P3 — 信息压缩：多句并一句
+### P4 — 信息压缩：多句并一句
 
-Find clusters of 2–4 short sentences that convey one idea, and **fuse them into a single dense sentence**.
+找到表达同一意思的 2-4 个短句，**压成一句**。短视频的每一秒都是奢侈品。
 
-| Before (3 sentences) | After (1 sentence) |
-|-----------------------|--------------------|
-| 普通人配不明白 openClaw / 腾讯直接把这事给你包了 / 它叫 WorkBuddy | 把普通人配不明白的 openClaw 弄成了 WorkBuddy |
+| Before (多句) | After (一句) |
+|---------------|-------------|
+| 以前是 命令记不住 / 报错看不懂 / 环境配不明白 / 多少人卡在第一步就放弃了 | 以前是 命令记不住 报错看不懂 环境配不明白！ |
+| 说完它就干 / 干错了还能自己改 | 说完它就干，干错了还能自己改 |
 
-**Target**: final script length ≈ 60–70% of the draft.
+**目标**：终稿长度 ≈ 初稿的 60-70%。
 
-### P4 — 关键词锤炼：核心词重复 3+ 次
+### P5 — 转折反差：用"但"制造期待弧线
 
-Pick **one** core keyword that anchors the viewer's memory (platform name, product name, or core concept) and repeat it naturally at least 3 times throughout the script.
+先讲旧世界的痛（难、贵、慢），再用一个**"但"字翻转**进入新世界。人脑天生追逐反差，这种结构自带留人效果。
 
-Example: "微信" appeared 3 times in the optimized script → viewer remembers "this thing works in WeChat".
+| 结构 | 示例 |
+|------|------|
+| 痛点 → 但 → 方案 | 以前是 命令记不住 报错看不懂 环境配不明白！**但**大模型加上OpenClaw 这道坎直接没了 |
+| 劣势 → 但 → 优势 | 巴掌大**但**屏幕键盘电池全内置 |
 
-### P5 — 比喻具象化：抽象概念配画面
+### P6 — 对比锚定：用熟悉事物建立价值感
 
-For every abstract benefit, add a **concrete metaphor** the viewer can visualize.
+抽象的"好"没有说服力。拿观众**已经熟悉的东西做参照物**，价值感瞬间具象。
 
-| Abstract | Concrete metaphor |
-|----------|-------------------|
-| AI 帮你完成工作 | 如同在微信上有了自己的下属 |
-| 这个工具很智能 | 相当于给你的手机装了个大脑 |
+| 抽象表述 | 对比锚定 |
+|----------|----------|
+| 很高效 | 效率比windows电脑不知道高到哪里去了 |
+| AI很智能 | 如同在微信上有了自己的下属 |
+| 操作简单 | 比点外卖还简单 |
 
-### P6 — 口语化增强：像朋友聊天
+**原则**：参照物必须是目标受众日常接触的事物。
 
-Replace written-Chinese phrasing with spoken-Chinese particles and colloquialisms.
+### P7 — 口语化增强：像跟朋友聊天
 
-**Techniques**:
-- Add 儿化音: 人事 → 人事儿
-- Add 语气词: 替你上班 → 替你上班咯
-- Use 反问/感叹: 加感叹号，用"居然""竟然""真的假的"
-- Short clauses, no subordinate clauses longer than 15 characters
+书面语在短视频里 = 催眠。换成**说人话**的语气。
 
-### P7 — 节奏加速：砍场景留金句
+**技巧清单**：
+- 加语气词："替你上班" → "替你上班咯"
+- 加反问/感叹："这能行吗？" "是不是帅炸了？"
+- 用口语连接词："你就正常说话" → "你就正常说人话下命令！"
+- 单句不超过 15 个字
 
-Draft scripts often have detailed scene descriptions (setting + action + dialogue). For short video, **keep only the punchline**, cut the setup.
+### P8 — 节奏加速：砍场景留金句
 
-| Before (5 lines of scene) | After (1 punchline) |
-|---------------------------|---------------------|
+初稿常有冗长的场景铺垫（地点+动作+对话）。短视频只需要**结论和金句**，过程一律砍掉。
+
+| Before (5行场景) | After (1句金句) |
+|------------------|----------------|
 | 你人在公司厕所打王者 / 忙里偷闲给它发条消息说 / 把上周的销售数据整理成周报 / 然后该打游戏打游戏 / 换个说法 | 你在公司放心打游戏 |
 
-**Rule**: If removing a sentence doesn't reduce understanding, remove it.
+**判断标准**：删掉这句话，观众理解是否受损？不受损就删。
 
-### P8 — 语气强化：标点即情绪
+### P9 — 风险过滤：删除法律/道德灰色内容
 
-- 陈述句结尾加 **！** 变成号召
-- 用 **？** 制造互动感
-- 三连排比加 **！** 制造气势: "不用配环境！不用装依赖！不用付费！"
+涉及版权、破解、灰色地带的内容，即使是"演示"也要删除。一条被举报下架的视频，投入归零。
 
-### P9 — 行动指令：明确 CTA
+**必删清单**：
+- ROM / 破解资源下载
+- 绕过付费墙的方法
+- 未授权的商标/品牌使用
+- 夸大功效的医疗/金融承诺
 
-结尾必须包含一个**清晰的行动号召**，且降低行动门槛。
+### P10 — 互动 CTA：引导评论而非单向喊话
 
-Pattern: `[获取方式] + [我已为你准备好] + [反问催促]`
+结尾不要只喊"关注我"。设计一个**观众愿意回答的问题**，降低互动门槛。
 
-Example: "目前官网已经公测 / 下载方式我放在评论区了 / 大伙不来试试吗"
+| 单向喊话 | 互动引导 |
+|----------|----------|
+| 评论区聊聊你怎么想的 | 评论区有需要么？一起聊聊吧！ |
+| 关注我获取更多 | 你最想用它做什么？评论区告诉我 |
+
+**公式**：`[低门槛问题] + [邀请感]`
 
 ---
 
 ## Optimization Workflow
 
-When user provides a draft script, execute these steps:
+收到初稿后，按顺序执行：
 
 ```
 Optimization Pipeline:
-- [ ] Step 1: Read draft, identify product/topic/platform/audience
-- [ ] Step 2: Apply P1 — rewrite opening as a hook question
-- [ ] Step 3: Apply P2 — relocate selling points to the top
-- [ ] Step 4: Apply P3 — compress sentence clusters (target 60-70% length)
-- [ ] Step 5: Apply P4 — choose and repeat core keyword 3+ times
-- [ ] Step 6: Apply P5 — add metaphors for abstract benefits
-- [ ] Step 7: Apply P6 — convert to conversational tone
-- [ ] Step 8: Apply P7 — cut scene setups, keep punchlines only
-- [ ] Step 9: Apply P8 — amplify punctuation for emotion
-- [ ] Step 10: Apply P9 — verify CTA exists and is clear
-- [ ] Step 11: Full read-through — check rhythm by reading aloud mentally
-- [ ] Step 12: Output optimized script + change summary table
+- [ ] Step 1: 通读初稿，提取产品/话题/平台/受众
+- [ ] Step 2: 回答核心问题 — "观众看完带走什么价值？"
+- [ ] Step 3: P1 — 用痛点/场景重写开头
+- [ ] Step 4: P2 — 扫描并替换所有技术术语
+- [ ] Step 5: P3 — 将核心卖点前移至前3句
+- [ ] Step 6: P4 — 压缩句群（目标60-70%长度）
+- [ ] Step 7: P5 — 在问题→方案转折处加"但"
+- [ ] Step 8: P6 — 为抽象利益点添加对比锚定
+- [ ] Step 9: P7 — 全文口语化改写
+- [ ] Step 10: P8 — 砍掉冗余场景，只留金句
+- [ ] Step 11: P9 — 风险内容过滤
+- [ ] Step 12: P10 — 检查结尾CTA是否有互动引导
+- [ ] Step 13: 通读全文 — 默念一遍检查节奏
+- [ ] Step 14: 输出终稿 + 修改摘要表
 ```
 
 ## Output Format
 
-Always deliver results in this structure:
-
 ```
-## Optimized Script
+## 终稿
 
-[The full rewritten script, one line per sentence/beat]
+[完整改写后的文案，每句一行]
 
-## Change Summary
+## 修改摘要
 
-| Principle Applied | What Changed | Why |
-|-------------------|-------------|-----|
-| P1 Hook 前置 | ... | ... |
-| P3 信息压缩 | ... | ... |
+| 应用原则 | 改了什么 | 为什么改 |
+|----------|---------|---------|
+| P1 痛点开场 | ... | ... |
+| P4 信息压缩 | ... | ... |
 | ... | ... | ... |
 
-## Metrics
+## 数据指标
 
-- Original length: X lines
-- Optimized length: Y lines
-- Compression ratio: Z%
-- Hook type: [疑问/反常识/悬念/对比]
-- Core keyword: "..." (appeared N times)
+- 原稿行数: X
+- 终稿行数: Y
+- 压缩率: Z%
+- 开场类型: [痛点共情/反常识/悬念/对比]
+- 核心价值点: "..."
 ```
 
 ---
 
 ## Constraints
 
-- **Never invent product features** — only rephrase what the draft provides
-- **Preserve factual claims** — don't exaggerate numbers or capabilities
-- **Respect platform tone** — Douyin/Kuaishou skews casual; B站 skews informative; 视频号 skews mid-age friendly
-- **Max final length**: ≤ 25 lines for scripts under 60 seconds; ≤ 40 lines for 1–3 minute scripts
-- If the user provides the target platform, adjust tone accordingly
+- **不得捏造功能** — 只能改述初稿中已有的信息
+- **保留事实性数据** — 不夸大数字或能力
+- **适配平台调性** — 抖音/快手偏口语娱乐；B站偏信息密度；视频号偏中年友好
+- **长度上限**: ≤ 25 行（60秒以内）；≤ 40 行（1-3分钟）
+- 若用户指定了目标平台，据此调整语气
